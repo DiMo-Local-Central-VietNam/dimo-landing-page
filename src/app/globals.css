@@ -1,0 +1,116 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-serif: var(--font-lora), Georgia, serif;
+  --font-sans: var(--font-bvp), system-ui, -apple-system, sans-serif;
+}
+
+/* DiMo Master Design System v2 Tokens (1:1 parity with Flutter AppColors) */
+:root {
+  --background: #FAF6EF;
+  --surface: #FFFFFF;
+  --surface-glass: rgba(255, 255, 255, 0.78);
+  --surface-variant: #F2ECE2;
+  --primary: #0B7A6F;
+  --route-thread: #14A394;
+  --primary-container: #E3F4F1;
+  --on-primary: #FFFFFF;
+  --accent: #F59E4C;
+  --accent-strong: #B9531A;
+  --gold: #D4A63A;
+  --ink: #1E2A2F;
+  --ink-muted: #5B6B70;
+  --outline: #E4DDD0;
+  --rain: #4A6FA5;
+  --rain-container: #EEF2F8;
+}
+
+.dark {
+  --background: #121A1C;
+  --surface: #1B2528;
+  --surface-glass: rgba(27, 37, 40, 0.80);
+  --surface-variant: #243033;
+  --primary: #3CC5B3;
+  --route-thread: #3CC5B3;
+  --primary-container: #123B36;
+  --on-primary: #00201C;
+  --accent: #FFB571;
+  --accent-strong: #FFB571;
+  --gold: #E6C066;
+  --ink: #EEF2F1;
+  --ink-muted: #9FB0B3;
+  --outline: #2C3A3D;
+  --rain: #8FB0E0;
+  --rain-container: #1A2736;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Subtle Dó Paper organic warmth — never dot-grid */
+.paper-grain {
+  background-color: var(--background);
+  background-image: radial-gradient(
+    rgba(185, 155, 115, 0.045) 1px,
+    transparent 0
+  );
+  background-size: 24px 24px;
+}
+
+/* iOS 26 Restrained Liquid Glass */
+.liquid-glass {
+  background: var(--surface-glass);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid var(--outline);
+  box-shadow: 0 8px 32px rgba(18, 26, 28, 0.06);
+}
+
+@keyframes vivuBob {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(-1.5deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(2deg);
+  }
+}
+
+@keyframes vivuPulse {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.96);
+  }
+  50% {
+    opacity: 0.75;
+    transform: scale(1.06);
+  }
+}
+
+.vivu-float {
+  animation: vivuBob 4.2s ease-in-out infinite;
+}
+
+.vivu-glow {
+  animation: vivuPulse 3.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .vivu-float,
+  .vivu-glow {
+    animation: none !important;
+  }
+}
