@@ -5,7 +5,11 @@
 
 - **Web Repository:** `https://github.com/DiMo-Local-Central-VietNam/dimo-landing-page.git`
 - **Mobile App Repository (separate):** `https://github.com/Bachhoang2001/dimo-travel-app.git`
-- **Free GitHub Pages URL:** `https://dimo-local-central-vietnam.github.io/dimo-landing-page/`
+- **Official Landing Page (Marketing URL):** `https://dimo-local-central-vietnam.github.io/dimo-landing-page/`
+- **Privacy Policy URL:** `https://dimo-local-central-vietnam.github.io/dimo-landing-page/privacy/`
+- **Terms of Service URL:** `https://dimo-local-central-vietnam.github.io/dimo-landing-page/terms/`
+- **Support URL:** `https://dimo-local-central-vietnam.github.io/dimo-landing-page/support/`
+- **Official Support Email:** `dimo.vivu.support@gmail.com`
 
 ---
 

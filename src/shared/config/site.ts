@@ -25,7 +25,7 @@ export const SITE_CONFIG = {
     'https://dimo-local-central-vietnam.github.io',
   iosStoreUrl: process.env.NEXT_PUBLIC_IOS_STORE_URL?.trim() || '',
   androidStoreUrl: process.env.NEXT_PUBLIC_ANDROID_STORE_URL?.trim() || '',
-  supportEmail: 'hello.dimovivu@gmail.com',
+  supportEmail: 'dimo.vivu.support@gmail.com',
   socials: [
     {
       platform: 'TikTok',

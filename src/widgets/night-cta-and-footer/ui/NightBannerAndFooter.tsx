@@ -111,6 +111,12 @@ export function NightBannerAndFooter() {
               <p className="mt-3 text-xs sm:text-sm text-[var(--ink-muted)]">
                 {t.footer.craftedIn}
               </p>
+              <a
+                href={`mailto:${SITE_CONFIG.supportEmail}`}
+                className="mt-1 inline-block text-xs sm:text-sm font-medium text-[var(--primary)] hover:underline"
+              >
+                {SITE_CONFIG.supportEmail}
+              </a>
             </div>
 
             <div className="flex flex-wrap items-center gap-x-6 gap-y-3 text-sm font-medium text-[var(--ink)]">

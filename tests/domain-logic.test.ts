@@ -6,8 +6,9 @@ import { SITE_CONFIG, withBasePath } from '@/shared/config';
 import { TRANSLATIONS } from '@/shared/i18n';
 
 describe('DiMo Landing Page Domain & Brand Guardrails', () => {
-  it('enforces @dimo.vivu handle and brand promise across all locales', () => {
+  it('enforces @dimo.vivu handle, support email, and brand promise across all locales', () => {
     expect(SITE_CONFIG.socialHandle).toBe('@dimo.vivu');
+    expect(SITE_CONFIG.supportEmail).toBe('dimo.vivu.support@gmail.com');
     expect(SITE_CONFIG.brandPromise).toBe('No one pays to be listed on DiMo.');
     expect(TRANSLATIONS.en.hero.promise).toBe('No one pays to be listed on DiMo.');
     expect(TRANSLATIONS.vi.hero.promise).toBe('Không ai trả tiền để được lên DiMo.');
